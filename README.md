@@ -7,7 +7,7 @@ identity and access management (IAM) and security.
 
 | # | Lab | Focus | Status |
 | --- | ----- | ------- | -------- |
-| 1 | Windows Server Domain | AD DS, DNS, DHCP, GPO, file shares | In progress |
+| 1 | [Windows Server Domain](01-windows-server-domain/README.md) | AD DS, DNS, DHCP, GPO, file shares | In progress |
 | 2 | PowerShell AD Automation | Onboarding, offboarding, account audits | Planned |
 | 3 | Entra ID and Microsoft 365 Identity | MFA, conditional access, role assignments | Planned |
 
