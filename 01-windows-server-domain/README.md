@@ -21,8 +21,12 @@ flowchart LR
 
 ## What I Configured
 
-- [Item]: [short description] ([details](docs/build-guide.md))
-- [Item]: [short description] ([details](docs/build-guide.md))
+- **AD DS:** Promoted Windows Server 2025 (DC01) to a domain controller for the new `corp.lab` domain. ([details](docs/build-guide.md#ad-ds))
+- **DNS:** Hosted the domain's DNS zone on DC01 so domain-joined clients can locate the domain controller. ([details](docs/build-guide.md#dns))
+- **DHCP:** Set up a DHCP scope on DC01 to give CLIENT01 its IP address, gateway, and DNS settings. ([details](docs/build-guide.md#dhcp))
+- **OUs, Groups & Users:** Built an OU structure for departments (IT, HR, Sales), computers, servers, and disabled accounts, with security groups and user accounts in each. ([details](docs/build-guide.md#ous-groups-users))
+- **Group Policy:** Created GPOs for password and lockout rules, removable storage blocking, screen lock, Control Panel restriction for Sales, and department drive mappings. ([details](docs/build-guide.md#group-policy))
+- **File Shares (AGDLP):** Created department shares where users go into global groups, which are nested in domain local groups that hold the Modify permission on each folder. ([details](docs/build-guide.md#file-shares))
 
 ## Verification
 
